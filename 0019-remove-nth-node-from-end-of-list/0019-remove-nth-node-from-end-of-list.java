@@ -46,9 +46,9 @@ class Solution {
             fast = fast.next;
             slow = slow.next;
         }   
-        ListNode deleteNode = slow.next;
+        // ListNode deleteNode = slow.next;
         slow.next = slow.next.next;
-        deleteNode.next = null;
+        // deleteNode.next = null;
         return head;
     }
 }
