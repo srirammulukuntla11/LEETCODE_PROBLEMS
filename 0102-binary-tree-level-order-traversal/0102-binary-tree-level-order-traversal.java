@@ -34,9 +34,5 @@ class Solution {
             res.add(level);
         }
         return res;
-
-
-
-
     }
 }
