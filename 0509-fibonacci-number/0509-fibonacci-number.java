@@ -1,10 +1,9 @@
 class Solution {
-    public static int fibb(int n)
-    {
-        if(n<=1) return n;
-        return fibb(n-1)+fibb(n-2);
-    }
     public int fib(int n) {
-        return fibb(n);
+        int[] dp = new int[n+1];
+        Arrays.fill(dp,-1);
+        if(n <= 1) return n;
+        if(dp[n] != -1) return dp[n];
+        return dp[n] = fib(n-1)+fib(n-2);
     }
 }
